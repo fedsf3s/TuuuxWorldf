@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuuuxVisuals Launcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <header class="topbar">
+    <div class="brand"><div class="logo">T</div><div><b>TUUUX<span>VISUALS</span></b><small>CLIENT LAUNCHER</small></div></div>
+    <div class="top-right"><span class="version-dot"></span> MINECRAFT 1.21.1 <i>•</i> FABRIC</div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">YOUR GAME. YOUR RULES.</div>
+      <h1>PLAY<br><em>WITHOUT LIMITS.</em></h1>
+      <p class="subtitle">Твой Minecraft. Твой стиль. Твоя производительность.</p>
+      <div class="game-card">
+        <div class="game-info"><div class="game-icon">TV</div><div><b>TuuuxVisuals 1.21.1</b><small>Fabric Loader · Java 21 · Client Edition</small></div></div>
+        <div class="ready"><span></span> ГОТОВ К ЗАПУСКУ</div>
+      </div>
+      <div class="actions">
+        <button id="play" class="play" disabled><span>▶</span> PLAY</button>
+        <button id="login" class="login">Войти через Microsoft</button>
+      </div>
+      <div class="status" id="status">Войди в Microsoft-аккаунт, чтобы запустить игру.</div>
+      <div class="progress-wrap"><div class="progress" id="progress"></div></div>
+      <div class="progress-label" id="progressLabel">ОЖИДАНИЕ</div>
+    </section>
+    <aside class="settings">
+      <div class="panel-title">НАСТРОЙКИ ЗАПУСКА <span>01</span></div>
+      <label>ВЕРСИЯ КЛИЕНТА</label><div class="select-like">Minecraft 1.21.1 <b>FABRIC</b></div>
+      <label>ОПЕРАТИВНАЯ ПАМЯТЬ <strong id="ramValue">4 GB</strong></label>
+      <input id="ram" type="range" min="2" max="12" value="4" step="1">
+      <div class="range-labels"><span>2 GB</span><span>12 GB</span></div>
+      <div class="divider"></div>
+      <div class="feature"><span class="feature-icon">✦</span><div><b>Автоустановка Java</b><small>Подходящая Java устанавливается автоматически</small></div></div>
+      <div class="feature"><span class="feature-icon">↻</span><div><b>Fabric Loader</b><small>Загрузка стабильной версии при запуске</small></div></div>
+      <div class="feature"><span class="feature-icon">⚡</span><div><b>Папка клиента</b><small>%APPDATA%/.TuuuxVisuals</small></div></div>
+      <div class="divider"></div>
+      <div class="footer-note">TUUUXVISUALS <span>EARLY ACCESS 0.1.0</span></div>
+    </aside>
+  </main>
+  <footer><span>© 2026 TUUUXVISUALS</span><span>NOT AN OFFICIAL MINECRAFT PRODUCT</span></footer>
+  <script src="renderer.js"></script>
+</body>
+</html>
