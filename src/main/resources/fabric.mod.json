@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "tuuuxvisuals",
+  "version": "${version}",
+  "name": "TuuuxVisuals",
+  "description": "Orange-black Minecraft client with animated ClickGUI, HUD and client-side performance controls.",
+  "authors": ["Tuuux"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.tuuux.visuals.TuuuxVisualsClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
