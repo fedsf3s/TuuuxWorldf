@@ -19,9 +19,19 @@
   "build": {
     "appId": "dev.tuuux.visuals",
     "productName": "TuuuxVisuals Launcher",
-    "directories": { "output": "dist" },
-    "files": ["src/**/*", "package.json", "node_modules/**/*"],
-    "win": { "target": ["nsis"], "icon": "assets/icon.ico" },
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json",
+      "node_modules/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
