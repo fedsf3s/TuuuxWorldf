@@ -1,0 +1,31 @@
+name: Build TuuuxVisuals Launcher
+on:
+  push:
+    paths:
+      - 'launcher/**'
+      - '.github/workflows/launcher.yml'
+  workflow_dispatch:
+
+jobs:
+  windows-launcher:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: launcher/package.json
+      - name: Install dependencies
+        working-directory: launcher
+        run: npm install
+      - name: Build Windows installer
+        working-directory: launcher
+        run: npm run dist
+      - name: Upload installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: TuuuxVisuals-Launcher-Windows
+          path: launcher/dist/*.exe
