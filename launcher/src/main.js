@@ -1,6 +1,5 @@
 const { app, BrowserWindow, ipcMain } = require('electron');
 const path = require('node:path');
-const EMLLib = require('eml-lib');
 
 let mainWindow;
 let currentAccount = null;
@@ -35,6 +34,7 @@ app.on('activate', () => { if (BrowserWindow.getAllWindows().length === 0) creat
 
 ipcMain.handle('auth:login', async () => {
   try {
+    const EMLLib = await import('eml-lib');
     const auth = new EMLLib.MicrosoftAuth(mainWindow);
     currentAccount = await auth.auth();
     const name = currentAccount?.profile?.name || currentAccount?.name || 'Minecraft Player';
@@ -60,6 +60,7 @@ ipcMain.handle('game:launch', async (_event, settings) => {
     if (!Array.isArray(loaders) || !loaders[0]?.loader?.version) throw new Error('Список Fabric пуст.');
     const fabricVersion = loaders[0].loader.version;
 
+    const EMLLib = await import('eml-lib');
     const launcher = new EMLLib.Launcher({
       root: 'TuuuxVisuals',
       account: currentAccount,
